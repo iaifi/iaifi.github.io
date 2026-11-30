@@ -1,21 +1,21 @@
 - type: "journal-club"
   semester: "fall-2026"
-  speaker-name: "Speaker TBA"
-  speaker-title: ""
+  speaker-name: "Victor Breso Pla"
+  speaker-title: 
   speaker-affiliation:
   speaker-website:
   speaker-photo-location:
   start-date-time: "2026-12-03 12:00"
   end-date-time: "2026-12-03 13:00"
   talk-location: "IAIFI Penthouse"
-  talk-title: "How should science be communicated in the age of AI"
-  talk-abstract: "Details to come"
+  talk-title: "How should we benchmark AI for Science?"
+  talk-abstract: "As AI is becoming an increasingly important tool for science, it is important to assess its real capabilities. A large number of papers have tried to tackle this issue by proposing benchmarks for AI agentic systems on a wide range of tasks, from domain-specific parts of an analysis to full scientific pipelines. In this discussion session we will discuss the specific skills targeted by these benchmarks and whether they consitute a faithful evaluation of AI frameworks for science."
   slides-link:
   youtube-link:
   speaker-thrust:
   speaker-gender:
   talk-attendance:  in person,  virtual
-  calendar-link: ""
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MzlhN21wdTFya3Y5MDQ0anV0a2xoNm90Y2pfMjAyNjEyMDNUMTcwMDAwWiBwNzFva3JscDFlYm9rMWkyN21zaDNmb2R1OEBn&tmsrc=p71okrlp1ebok1i27msh3fodu8%40group.calendar.google.com&scp=ALL"
 
 - type: "journal-club"
   semester: "fall-2026"
