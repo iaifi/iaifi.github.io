@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2026-09-14
+title: "A Programmable Optics Cloud Laboratory"
+authors: "Sachin Vaidya, Caio Silva, Seou Choi, Joshua Chen, Marin Soljačić"
+abstract: "Laboratory automation can improve experimental throughput, accessibility, and reproducibility, but many robotic laboratory systems remain difficult to reconfigure. This challenge is especially pronounced in free-space optics, where experiments are built from heterogeneous components, require precise alignment, and are frequently rearranged as experimental goals change. In this work, we present the Programmable Infrastructure for Cloud Optics (PICO), a robotic cloud-laboratory architecture designed to make reconfigurable optical experiments easier to program, operate, and reproduce. PICO provides a common domain-specific abstraction and software layer through which experimental configurations and actions can be controlled across different user interfaces. This enables the same physical laboratory to support remote interactive use, scripted experiments, autonomous routines, and features such as version control. We implement PICO on a robotic free-space optics platform and demonstrate it through an experimental case study."
+arxiv: "2609.16413"
+date-updated: 2026-12-04
+journal:
+doi:
+nsf-par:
+code: 
+publication-date:
+bib-tex: |
+    @misc{vaidya2026programmableopticscloudlaboratory,
+      title={A Programmable Optics Cloud Laboratory}, 
+      author={Sachin Vaidya and Caio Silva and Seou Choi and Joshua Chen and Marin Soljačić},
+      year={2026},
+      eprint={2609.16413},
+      archivePrefix={arXiv},
+      primaryClass={physics.optics},
+      url={https://arxiv.org/abs/2609.16413},
+    }
