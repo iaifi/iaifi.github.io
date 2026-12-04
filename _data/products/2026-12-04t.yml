@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: E
+arxiv-date: 2026-07-22
+title: "Machine Can Automatically Discover Parametric Functions to Model HEP Data"
+authors: "Ho Fung Tsoi, Dylan Rankin, Cecile Caillol, Miles Cranmer, Sridhara Dasu, Javier Duarte, Philip Harris, Elliot Lipeles"
+abstract: "In HEP data analyses, finding an adequate function to model binned data has largely relied on a manual process: guess a functional form by intuition, fit, examine, then repeat until successful. We show that this iterative process can be automated by a machine using symbolic regression, which performs a data-driven search over function space without requiring prior knowledge of what an adequate function should look like. We present the SymbolFit package, which pairs symbolic regression with uncertainty modeling to target HEP analysis use cases, and demonstrate it on the CMS and ATLAS Run 2 dijet spectra: 560 independent seeded runs across seven simple fit configurations generated over 1000 functions fitting the spectra with χ2/NDF≈1, and 111 of the runs rediscovered the very dijet and UA2 functions used in published dijet searches."
+arxiv: "2607.19750"
+date-updated: 2026-12-04
+journal:
+doi:
+nsf-par:
+code: 
+publication-date:
+bib-tex: |
+    @misc{tsoi2026machineautomaticallydiscoverparametric,
+      title={Machine Can Automatically Discover Parametric Functions to Model HEP Data}, 
+      author={Ho Fung Tsoi and Dylan Rankin and Cecile Caillol and Miles Cranmer and Sridhara Dasu and Javier Duarte and Philip Harris and Elliot Lipeles},
+      year={2026},
+      eprint={2607.19750},
+      archivePrefix={arXiv},
+      primaryClass={hep-ex},
+      url={https://arxiv.org/abs/2607.19750},
+    }

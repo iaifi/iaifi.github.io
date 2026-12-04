@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2026-08-19
+title: "Learning Topological Features of Zˆ-invariants"
+authors: "Brandon Robinson, Shimal Harichurn, Fabian Ruehle, Sergei Gukov, Rak-Kyeong Seong, Miranda C. N. Cheng"
+abstract: "Machine learning and data analysis techniques have recently emerged as powerful tools for identifying patterns and formulating conjectures in mathematical research, most notably in the field of low-dimensional topology. In this paper, we initiate a systematic approach to handling mathematical data structured as (truncated) infinite q-series, or equivalently, infinite series of integers. To apply this data analysis pipeline, we construct a comprehensive dataset of Zˆ-invariants (homological blocks) for plumbed 3-manifolds. We demonstrate that neural networks can reliably extract essential topological information, such as homology class and underlying graph structure, directly from the q-series coefficients. A central feature of our methodology is a focus on interpretability; by contrasting local gradient sensitivity with global feature relevance, we reveal that the networks learn to bypass complex topological rules in favor of specific spectral and geometric proxies. Finally, we apply this pipeline to probe homology cobordism, discovering a high-accuracy predictive relationship between the Zˆ-invariant exponents and the Heegaard Floer d-invariant (correction term). These results suggest that Zˆ-invariants capture subtle geometric information regarding cobordism equivalences, warranting a new direction for the study of quantum invariants."
+arxiv: "2608.18570"
+date-updated: 2026-12-04
+journal:
+doi:
+nsf-par:
+code: 
+publication-date:
+bib-tex: |
+    @misc{robinson2026learningtopologicalfeatureswidehat,
+      title={Learning Topological Features of $\widehat Z$-invariants}, 
+      author={Brandon Robinson and Shimal Harichurn and Fabian Ruehle and Sergei Gukov and Rak-Kyeong Seong and Miranda C. N. Cheng},
+      year={2026},
+      eprint={2608.18570},
+      archivePrefix={arXiv},
+      primaryClass={hep-th},
+      url={https://arxiv.org/abs/2608.18570}, 
+    }
