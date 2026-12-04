@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: F
+arxiv-date: 2026-08-03
+title: "Beckmann Transport Models: From Autonomous Flows to One-Step Maps"
+authors: "Lee Cheuk-Kit, Florentin Coeurdoux, Yuyuan Chen, Sophia Tang, Peter Potaptchik, Yilun Du, Michael Samuel Albergo, Eric Vanden-Eijnden"
+abstract: "We propose an instantiation of flow matching that relies on a time-independent velocity field---an autonomous flow---to exactly map between two distributions when the target is supported on a sufficiently lower-dimensional data manifold. We also show that the associated one-step generative map is constant in the direction of the autonomous velocity field and therefore satisfies a simple conservation equation, which motivates learning the map directly from samples. These autonomous flows and maps give a dynamical meaning to the flux constraint of Beckmann's transportation problem, and we show that, under suitable conditions, the construction extends beyond flow matching to other probability fluxes satisfying the same constraint. The resulting framework includes, for instance, a closed-form Coulomb transport closely related to Poisson Flow and a flow-matching-consistent version of Equilibrium Matching. We illustrate these distinctions and demonstrate the effectiveness of the autonomous flow and the one-step map on ImageNet 256×256."
+arxiv: "2608.01692"
+date-updated: 2026-12-04
+journal:
+doi:
+nsf-par:
+code: 
+publication-date:
+bib-tex: |
+  @misc{cheukkit2026beckmanntransportmodelsautonomous,
+      title={Beckmann Transport Models: From Autonomous Flows to One-Step Maps}, 
+      author={Lee Cheuk-Kit and Florentin Coeurdoux and Yuyuan Chen and Sophia Tang and Peter Potaptchik and Yilun Du and Michael Samuel Albergo and Eric Vanden-Eijnden},
+      year={2026},
+      eprint={2608.01692},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2608.01692},
+    }
