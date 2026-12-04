@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2026-09-09
+title: "Fast, Accurate, and Scalable Fermionic Neural Networks via Translation Equivariance"
+authors: "David D. Dai, Yen-Ting Lin, Marin Soljačić"
+abstract: "We demonstrate that designing a neural quantum state to be an exact eigenstate of the Hamiltonian's symmetries significantly improves both training speed and final variational energy. For the 2D electron gas, we design TorFormer, a neural network wavefunction which is an exact eigenstate of the total momentum. TorFormer describes both the Fermi liquid and Wigner crystal with no supervision and significantly outperforms Psiformer-based references up to large system sizes. For rs=30.0 and 40.0 at N=91, we compare TorFormer trained for 8K steps against the previous best NQS, which required 100K training steps. Our improvement to the total energy at rs=40.0, excluding the trivial Madelung part, is 0.12%---enormous compared to the tiny differences separating phases. Relative to Slater-Jastrow-backflow diffusion Monte Carlo, TorFormer's energy decrease is roughly 9.8 times that of the previous best NQS. Our work demonstrates that neural quantum states can both accurately and efficiently solve large-scale problems."
+arxiv: "2609.10186"
+date-updated: 2026-12-04
+journal:
+doi:
+nsf-par:
+code: 
+publication-date:
+bib-tex: |
+    @misc{dai2026fastaccuratescalablefermionic,
+      title={Fast, Accurate, and Scalable Fermionic Neural Networks via Translation Equivariance}, 
+      author={David D. Dai and Yen-Ting Lin and Marin Soljačić},
+      year={2026},
+      eprint={2609.10186},
+      archivePrefix={arXiv},
+      primaryClass={cond-mat.str-el},
+      url={https://arxiv.org/abs/2609.10186},
+    }
