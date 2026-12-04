@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: F
+arxiv-date: 2026-09-27
+title: "Discovering Symmetries in Neural Network Parameter Spaces"
+authors: "Bo Zhao, Nima Dehmamy, Robin Walters, Rose Yu"
+abstract: "Parameter space symmetries are important for understanding neural networks' loss landscape, training dynamics, and generalization. However, systematically identifying these symmetries remains a challenge. In this paper, we formalize data-dependent parameter symmetries and characterize loss invariance and the group-action axioms through infinitesimal conditions, which provide objectives for jointly learning group generators and nonlinear action maps. Our framework systematically uncovers parameter symmetries, including previously unknown ones. To study larger networks, we establish conditions under which subnetwork symmetries extend to the full model. The same construction gives an explicit family of finite-batch symmetries, providing both analytical examples and a foundation for discovery through small subnetworks. Using the infinitesimal characterization and subnetwork construction, we implement a framework for automated discovery of parameter symmetries, and successfully uncovered symmetries in various architectures, including pretrained transformer models."
+arxiv: "2609.33527"
+date-updated: 2026-12-04
+journal:
+doi:
+nsf-par:
+code: 
+publication-date:
+bib-tex: |
+    @@misc{zhao2026discoveringsymmetriesneuralnetwork,
+      title={Discovering Symmetries in Neural Network Parameter Spaces}, 
+      author={Bo Zhao and Nima Dehmamy and Robin Walters and Rose Yu},
+      year={2026},
+      eprint={2609.33527},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2609.33527},
+    }
