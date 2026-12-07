@@ -10,12 +10,12 @@
   talk-location: "MIT Kolker Room, 26-414"
   talk-title: "Thematic Discussion: Generative Models"
   talk-abstract: "'Generative model' can mean many things. The target distribution may be given by data samples, by an unnormalized density, or only through a loss, and what we demand of the model differs between these settings. Mathis Gerdes will open with these distinctions, drawing on applications in quantum field theory. Christina Reissel and Gaia Grosso will discuss uncertainty and mismodelling in validating generative models. Binxu Wang will approach diffusion models from a physics perspective. After the short talks we will have room for discussion: when can we trust a generative model, what structure should we build in, and what carries over between scientific problems and mainstream machine learning?"
-  slides-link:
-  youtube-link:
+  slides-link: https://drive.google.com/drive/folders/11misrJgdIQ1FzdB8G3xa2OTFKdOtja3z?usp=sharing
+  youtube-link: https://mit.zoom.us/rec/share/7wvGE2G53kltg2S6H4EbXTzmu_sMaceFWXXvGp1jOTcEEMVY9yB_5dtlUp6Tdavl.FaOug_rApbcKvVnk?from=hub
   speaker-thrust:
   speaker-gender:
-  talk-attendance-in-person:
-  talk-attendance-virtual:
+  talk-attendance-in-person: 15
+  talk-attendance-virtual: 14
   calendar-link: https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NXY4YXRrdDRoaDBudnVicGp0cDNpb2JoZHMgcDcxb2tybHAxZWJvazFpMjdtc2gzZm9kdThAZw&tmsrc=p71okrlp1ebok1i27msh3fodu8%40group.calendar.google.com
   
 - type: "thematic-discussion"

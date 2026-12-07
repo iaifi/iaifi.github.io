@@ -1,5 +1,24 @@
 - type: "journal-club"
   semester: "fall-2026"
+  speaker-name: "Victor Breso Pla and Victoria Zhang"
+  speaker-title: "Lunch Discussion Organizers"
+  speaker-affiliation: "IAIFI"
+  speaker-website:
+  speaker-photo-location:
+  start-date-time: "2026-12-10 12:00"
+  end-date-time: "2026-12-10 13:00"
+  talk-location: "IAIFI Penthouse"
+  talk-title: "IAIFI at NeurIPS Round Table"
+  talk-abstract: "IAIFI researchers are well represented at NeurIPS 2026. Take a look at the papers we have collected and come with any you would like to discuss with fellow IAIFI members in more detail."
+  slides-link:
+  youtube-link:
+  speaker-thrust:
+  speaker-gender:
+  talk-attendance:  in person,  virtual
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MzlhN21wdTFya3Y5MDQ0anV0a2xoNm90Y2pfMjAyNjEyMTBUMTcwMDAwWiBwNzFva3JscDFlYm9rMWkyN21zaDNmb2R1OEBn&tmsrc=p71okrlp1ebok1i27msh3fodu8%40group.calendar.google.com"
+
+- type: "journal-club"
+  semester: "fall-2026"
   speaker-name: "Victor Breso Pla"
   speaker-title: "Postdoc"
   speaker-affiliation: "Harvard"
