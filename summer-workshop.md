@@ -13,6 +13,9 @@ The IAIFI Summer Workshop brings together researchers from across Physics and AI
 {:.success}
 -->
 
+**Plans for the 2027 IAIFI Summer Workshop will be announced in early 2027. [Join our mailing list](http://mailman.mit.edu/mailman/listinfo/iaifi-news) to be notified.** 
+{:.success}
+
 **Recordings from the 2026 IAIFI Summer Workshop are now available.** [Watch the recordings on YouTube](https://www.youtube.com/playlist?list=PLTWir0mD34MA). 
 {:.success}
 
