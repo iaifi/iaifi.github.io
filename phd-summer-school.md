@@ -8,9 +8,9 @@ title: IAIFI Summer School
 {:.success}
 -->
 
-<img src="images/phd-summer-school-logo-2026.png" align="left" style="max-width:5990px;width:100%" hspace="10" vspace="10"> 
+<img src="images/phd-summer-school-logo-2027.png" align="left" style="max-width:5990px;width:100%" hspace="10" vspace="10"> 
 
-# Summer School 2026
+# Summer School 2027
 
 <img src="images/SummerSchool2026GroupPhoto.png" align="right" style="max-width:936px;width:50%" hspace="10" vspace="10"> 
 
