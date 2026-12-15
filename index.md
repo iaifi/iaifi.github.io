@@ -232,6 +232,9 @@ Learn more about the National AI Institutes program from the [AI Institutes Virt
 <a class="twitter-timeline" href="https://twitter.com/iaifi_news?ref_src=twsrc%5Etfw">Tweets by iaifi_news</a> <script async src="https://platformß.twitter.com/widgets.js" charset="utf-8"></script>
 --->
 
+***IAIFI Investigator Matt Schwartz debated MIT Professor Manolis Kellis at a live SuperDebate event in Boston.*** [Watch the full debate "Humans will continue to make essential contributions to scientific discovery"](https://youtu.be/WMKDCvYBffc). *November 17, 2026*
+{:.info}
+
 ***IAIFI Deputy Director Phiala Shanahan, IAIFI Fellow Mathis Gerdes, and collaborators partner with Colfax on accelerating lattice QCD simulations.*** [Read the blog post](https://research.colfax-intl.com/accelerating-staple-networks-for-normalizing-flows-in-lattice-quantum-chromodynamics/) describing their use of CuTe DSL kernels to accelerate staple networks for normalizing flows in lattice quantum chromodynamics.
 *November 24, 2026*
 {:.info}
