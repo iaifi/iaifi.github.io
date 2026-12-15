@@ -6,7 +6,7 @@ authors: "Ryan Abbott, Denis Boyda, Yang Fu, Daniel C. Hackett, Gurtej Kanwar, F
 abstract: "Normalizing flows can be used to construct unbiased, reduced-variance estimators for lattice field theory observables that are defined by a derivative with respect to action parameters. This work implements the approach for observables involving gluonic operator insertions in the SU(3) Yang-Mills theory and two-flavor Quantum Chromodynamics (QCD) in four space-time dimensions. Variance reduction by factors of 10-60 is achieved in glueball correlation functions and in gluonic matrix elements related to hadron structure, with demonstrated computational advantages. The observed variance reduction is found to be approximately independent of the lattice volume, so that volume transfer can be utilized to minimize training costs."
 arxiv: "2603.02984"
 date-updated: 2026-03-31
-journal: Physical Review D, Vol. 114, 014513
+journal: "Physical Review D, Vol. 114, 014513"
 doi: https://doi.org/10.1103/5xns-7qmj
 nsf-par:
 code:
