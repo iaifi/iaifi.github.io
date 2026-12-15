@@ -5,11 +5,11 @@ title: "Darkness in the Crust: Searching for the truly 'Dark' Subhalos with Pale
 authors: "Xiuyuan Zhang, Lina Necib, Denis Erkal"
 abstract: "Low-mass dark matter (DM) subhalos are pivotal in understanding the small-scale structure of the universe, thereby offering a sensitive method to discriminate between different cosmological models. In this study, we estimate the local number density of cold DM subhalos in the solar neighborhood, and demonstrate that their sparse distribution makes their detection via direct detection experiments highly improbable. However, it is plausible to expect that an  number of subhalos could be detected by Paleo-detectors, a proposed new technique to look for DM by reading out damage tracks left by past DM interactions in minerals, due to their extended exposure times. Hence, we explore how Paleo-detectors can serve as effective probes for the properties of low-mass subhalos, . We find that Paleo-detectors might be able to constrain certain regions of the subhalo mass-concentration relation (for subhalo masses of  if DM has a mass of GeV). This is a new and complementary type of study that seeks to combine information from the particle nature of DM to that of small scale structures."
 arxiv: "2504.13247"
-journal:
-doi:
+journal: Journal of Cosmology and Astroparticle Physics, Volume 2026, September 2026
+doi: https://doi.org/10.1088/1475-7516/2026/09/104
 nsf-par:
 code:
-publication-date:
+publication-date:  2026-09-23
 bib-tex: |
   @article{zhang2025darknesscrustsearchingtruly,
       title={Darkness in the Crust: Searching for the truly ""Dark"" Subhalos with Paleo-detectors},
