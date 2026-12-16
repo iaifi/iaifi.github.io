@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: E
+arxiv-date: 2026-07-24
+title: "Machine Can Automatically Discover Parametric Functions to Model HEP Data"
+authors: "Ho Fung Tsoi, Dylan Rankin, Cecile Caillol, Miles Cranmer, Sridhara Dasu, Javier Duarte, Philip Harris, Elliot Lipeles"
+abstract: "In HEP data analyses, finding an adequate function to model binned data has largely relied on a manual process: guess a functional form by intuition, fit, examine, then repeat until successful. We show that this iterative process can be automated by a machine using symbolic regression, which performs a data-driven search over function space without requiring prior knowledge of what an adequate function should look like. We present the SymbolFit package, which pairs symbolic regression with uncertainty modeling to target HEP analysis use cases, and demonstrate it on the CMS and ATLAS Run 2 dijet spectra: 560 independent seeded runs across seven simple fit configurations generated over 1000 functions fitting the spectra with χ2/NDF≈1, and 111 of the runs rediscovered the very dijet and UA2 functions used in published dijet searches."
+arxiv: "2607.19750"
+date-updated: 2026-12-16
+journal: "The European Physical Journal C, Volume 86, article number 1333"
+doi: https://doi.org/10.1140/epjc/s10052-026-16561-8
+nsf-par:
+code: https://gitlab.cern.ch/lhcb/Moore
+publication-date: 2026-11-17
+bib-tex: |
+    @misc{albrecht2026decorrelationneuralnetworksparticle,
+      title={Decorrelation of neural networks from particle lifetimes in the LHCb topological $b$ trigger}, 
+      author={Johannes Albrecht and Alessandro Bertolin and James Connaughton and Jonathan Davies and Blaise Delaney and Agnieszka Dziurda and Conor Fitzpatrick and Maciej Giza and Vava V. Gligorov and James A. Gooding and Nicole Schulte and Nicole Skidmore and Mika Vesterinen and Mike Williams and Shunan Zhang and Valeriia Zhovkovska},
+      year={2026},
+      eprint={2607.22281},
+      archivePrefix={arXiv},
+      primaryClass={hep-ex},
+      url={https://arxiv.org/abs/2607.22281},
+    }
