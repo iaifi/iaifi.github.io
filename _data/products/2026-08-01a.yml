@@ -1,0 +1,27 @@
+type: paper
+iaifi-thrust: F
+arxiv-date: 
+title: "Hierarchy of angular effects in a universal-mesh representation of a sampling calorimeter"
+authors: "J A Chala-Casanova and Vidya Manian"
+abstract: "Fast simulation of electromagnetic calorimeter showers via deep generative models requires learning a distribution conditioned on the incident energy and angles of the primary particle. We show that for the LEMURS universal-mesh representation of the FCCeeCLD silicon–tungsten sampling calorimeter (a co-rotating cylindrical grid aligned with the photon direction), this three-parameter conditioning problem reduces to one parameter plus a deterministic post-processing step. Analysing the complete FCCeeCLD subset of 939 010 Geant4 events, we identify a hierarchy of four residual angular effects, set against the dominant energy dependence of the normalised shower shape, whose Kullback–Leibler divergence between extreme energy bands is of order. Against this scale, the normalised longitudinal profile depends weakly on the polar angle, at the level. This residual factorises multiplicatively into a universal sampling-layer pattern and an empirically characterised angular amplitude with twelve-fold azimuthal modulation. Three further effects admit closed-form analytic descriptions: a sampling-fraction correction of a few percent, an azimuthal dipole proportional to, and a dodecagonal imprint on the dipole amplitude. We validate the factorised operator directly, without training any model: applying it to near-normal-incidence Geant4 showers reproduces independent oblique-incidence targets, and each correction acts exclusively on the observable it targets: an orthogonality exact by construction and confirmed numerically. The dominant shower physics therefore depends solely on the incident energy, with all angular dependence captured by analytic closed-form corrections and a compact empirical tabulation applied as a post-processing step. Generative models for this detector can accordingly be designed with a one-dimensional conditioning space, eliminating the need to learn angular interpolation over the full acceptance."
+arxiv: ""
+journal: "Machine Learning: Science and Technology, Volume 7, Number 4"
+doi: https://doi.org/10.1088/2632-2153/ae911f
+nsf-par:
+code: 
+publication-date: 2026-08-19
+bib-tex: |
+  @article{ChalaCasanova2026,
+  doi       = {10.1088/2632-2153/ae911f},
+  url       = {https://doi.org/10.1088/2632-2153/ae911f},
+  year      = {2026},
+  month     = {aug},
+  publisher = {IOP Publishing},
+  volume    = {7},
+  number    = {4},
+  pages     = {045063},
+  author    = {Chala-Casanova, J. A. and Manian, Vidya},
+  title     = {Hierarchy of angular effects in a universal-mesh representation of a sampling calorimeter},
+  journal   = {Machine Learning: Science and Technology},
+  abstract  = {Fast simulation of electromagnetic calorimeter showers via deep generative models requires learning a distribution conditioned on the incident energy and angles  of the primary particle. We show that for the LEMURS universal-mesh representation of the FCCeeCLD silicon–tungsten sampling calorimeter (a co-rotating cylindrical grid aligned with the photon direction), this three-parameter conditioning problem reduces to one parameter plus a deterministic post-processing step. Analysing the complete FCCeeCLD subset of 939 010 Geant4 events, we identify a hierarchy of four residual angular effects, set against the dominant energy dependence of the normalised shower shape, whose Kullback–Leibler divergence  between extreme energy bands is of order . Against this scale, the normalised longitudinal profile depends weakly on the polar angle, at the  level. This residual factorises multiplicatively into a universal sampling-layer pattern and an empirically characterised angular amplitude with twelve-fold azimuthal modulation. Three further effects admit closed-form analytic descriptions: a sampling-fraction correction of a few percent, an azimuthal dipole proportional to , and a dodecagonal imprint on the dipole amplitude. We validate the factorised operator directly, without training any model: applying it to near-normal-incidence Geant4 showers reproduces independent oblique-incidence targets, and each correction acts exclusively on the observable it targets: an orthogonality exact by construction and confirmed numerically. The dominant shower physics therefore depends solely on the incident energy, with all angular dependence captured by analytic closed-form corrections and a compact empirical tabulation applied as a post-processing step. Generative models for this detector can accordingly be designed with a one-dimensional conditioning space, eliminating the need to learn angular interpolation over the full acceptance.},
+  }
