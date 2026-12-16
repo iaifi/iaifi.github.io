@@ -1,0 +1,26 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2024-07-29
+title: "Hamiltonian Lattice Formulation of Compact Maxwell-Chern-Simons Theory"
+authors: "Changnan Peng, Maria Cristina Diamantini, Lena Funcke, Syed Muhammad Ali Hassan, Karl Jansen, Stefan Kühn, Di Luo, Pranay Naredi"
+abstract: "In this paper, a Hamiltonian lattice formulation for 2+1D compact Maxwell-Chern-Simons theory is derived. We analytically solve this theory and demonstrate that the mass gap in the continuum limit matches the well-known continuum formula. Our formulation preserves topological features such as the quantization of the Chern-Simons level, the degeneracy of energy eigenstates, the non-trivial properties of Wilson loops, and the mutual and self statistics of anyons. This work lays the groundwork for future Hamiltonian-based simulations of Maxwell-Chern-Simons theory on classical and quantum computers."
+arxiv: "2407.20225"
+journal: "Physical Review D, vol. 114, 034511"
+doi: https://doi.org/10.1103/rrzw-s456
+nsf-par:
+code: 
+publication-date: 2026-08-13
+bib-tex: |
+  @article{Peng_2026,
+   title={Hamiltonian lattice formulation of compact Maxwell-Chern-Simons theory},
+   volume={114},
+   ISSN={2470-0029},
+   url={http://dx.doi.org/10.1103/rrzw-s456},
+   DOI={10.1103/rrzw-s456},
+   number={3},
+   journal={Physical Review D},
+   publisher={American Physical Society (APS)},
+   author={Peng, Changnan and Diamantini, Maria Cristina and Funcke, Lena and Hassan, Syed Muhammad Ali and Jansen, Karl and Kühn, Stefan and Luo, Di and Naredi, Pranay},
+   year={2026},
+   month=Aug },
+  }
