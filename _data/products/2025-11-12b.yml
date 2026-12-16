@@ -1,0 +1,26 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2025-11-12
+title: "Information Processing in Quantum Thermodynamic Systems: an Autonomous Hamiltonian Approach"
+authors: "Shou-I Tang, Emery Doucet, Akram Touil, Sebastian Deffner, Akira Sone"
+abstract: "Extending the quantum formulation of [Phys. Rev. X 3, 041003 (2013)] to a more general setting for studying the thermodynamics of information processing including initial correlations, we generalize the second law of thermodynamics to account for information processing in such autonomous systems. We consider a composite quantum system consisting of a principal system, heat bath, memory, and work source, and adopt an autonomous Hamiltonian framework. We derive constraints on the total Hamiltonian that ensure the work source to act as a catalyst preserving its original randomness, namely that the total unitary evolution must have a unitary partial transpose. We show that this requirement is equivalent to the commutativity of operators acting on the joint system of the principal system, bath, and memory, which underlies the Hamiltonian structure. Next, we generalize the quantum speed limit for the joint dynamics of system and memory to the quantum thermodynamic speed limit, from which we obtain a dynamical version of Landauer's bound. More importantly, we also interpret this quantum thermodynamic speed limit in the context of quantum hypothesis testing."
+arxiv: "2511.08858"
+journal: "Physical Review E, Vol. 114, 024144"
+doi: https://doi.org/10.1103/rwkz-dc5z
+nsf-par:
+code: 
+publication-date: 2026-08-21
+bib-tex: |
+  @article{Tang_2026,
+   title={Information processing in quantum thermodynamic systems: An autonomous Hamiltonian approach},
+   volume={114},
+   ISSN={2470-0053},
+   url={http://dx.doi.org/10.1103/rwkz-dc5z},
+   DOI={10.1103/rwkz-dc5z},
+   number={2},
+   journal={Physical Review E},
+   publisher={American Physical Society (APS)},
+   author={Tang, Shou-I and Doucet, Emery and Touil, Akram and Deffner, Sebastian and Sone, Akira},
+   year={2026},
+   month=Aug },
+  }
