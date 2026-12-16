@@ -1,0 +1,22 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2025-11-11
+title: "Path integral predictions for pre-asymptotic false vacuum decay"
+authors: "Joshua Lin, Bruno Scheihing-Hitschfeld, Thomas Steingasser"
+abstract: "When tunneling occurs out of generic initial states, a significant fraction of probability is lost at early times during which the dynamics is governed by excited resonance states. However, first-principles analyses based on path integrals have only captured the leading asymptotic behavior during which the tunneling rate is dominated by the false vacuum contribution. In this work, we discuss the behavior in the pre-asymptotic regime from a first-principles path integral perspective. We demonstrate how the relevant expressions can be evaluated systematically through semi-classical methods in the recently developed steadyon picture. This approach allows one to trace the role of the relevant physical scales, making transparent the underlying assumptions and approximations and offering a clear path to establishing a systematically improvable framework to evaluate tunneling rates non-perturbatively."
+arxiv: "2511.08669"
+journal: "Physical Review D, Vol. 114, L011903"
+doi: https://doi.org/10.48550/arXiv.2511.08669
+nsf-par:
+code: 
+publication-date: 2026-07-06
+bib-tex: |
+  @misc{lin2025pathintegralpredictionspreasymptotic,
+      title={Path integral predictions for pre-asymptotic false vacuum decay}, 
+      author={Joshua Lin and Bruno Scheihing-Hitschfeld and Thomas Steingasser},
+      year={2025},
+      eprint={2511.08669},
+      archivePrefix={arXiv},
+      primaryClass={hep-th},
+      url={https://arxiv.org/abs/2511.08669},
+  }
