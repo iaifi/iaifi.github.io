@@ -1,0 +1,23 @@
+type: paper
+iaifi-thrust: E
+arxiv-date: 2026-07-24
+title: "Decorrelation of neural networks from particle lifetimes in the LHCb topological"
+authors: "Johannes Albrecht, Alessandro Bertolin, James Connaughton, Jonathan Davies, Blaise Delaney, Agnieszka Dziurda, Conor Fitzpatrick, Maciej Giza, Vava V. Gligorov, James A. Gooding, Nicole Schulte, Nicole Skidmore, Mika Vesterinen, Mike Williams, Shunan Zhang, Valeriia Zhovkovska"
+abstract: "The LHCb topological beauty trigger is the primary set of algorithms for selecting collision events containing b-hadrons in the fully software-based LHCb trigger. The algorithms apply monotonic Lipschitz neural networks (NNs) to select vertices of charged particles consistent with the distinct topology of a b decay, i.e., those with large lifetimes and transverse momentum. Many analyses of the events recorded require that the selection must be unbiased with respect to the b-hadron lifetime at large lifetimes. Accurate reconstruction is challenging in busier detector environments, in which several visible proton-proton collisions occur simultaneously per bunch crossing, such that misassociation of decay products can result in vertices with artificially large measured lifetimes. This paper presents two approaches to mitigate correlations between NN scores and candidate lifetimes at large lifetime, and evaluates the performance of the resulting models."
+arxiv: "2607.22281"
+date-updated: 2026-12-16
+journal: "The European Physical Journal C, Volume 86, article number 1333"
+doi: https://doi.org/10.1140/epjc/s10052-026-16561-8
+nsf-par:
+code: https://gitlab.cern.ch/lhcb/Moore
+publication-date: 2026-11-17
+bib-tex: |
+    @misc{albrecht2026decorrelationneuralnetworksparticle,
+      title={Decorrelation of neural networks from particle lifetimes in the LHCb topological $b$ trigger}, 
+      author={Johannes Albrecht and Alessandro Bertolin and James Connaughton and Jonathan Davies and Blaise Delaney and Agnieszka Dziurda and Conor Fitzpatrick and Maciej Giza and Vava V. Gligorov and James A. Gooding and Nicole Schulte and Nicole Skidmore and Mika Vesterinen and Mike Williams and Shunan Zhang and Valeriia Zhovkovska},
+      year={2026},
+      eprint={2607.22281},
+      archivePrefix={arXiv},
+      primaryClass={hep-ex},
+      url={https://arxiv.org/abs/2607.22281},
+    }

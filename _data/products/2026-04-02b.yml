@@ -6,11 +6,11 @@ authors: "Christian Ferko, James Halverson, Vishnu Jejjala, Brandon Robinson"
 abstract: "Neural network field theory formulates field theory as a statistical ensemble of fields defined by a network architecture and a density on its parameters. We extend the construction to topological settings via the inclusion of discrete parameters that label the topological quantum number. We recover the Berezinskii--Kosterlitz--Thouless transition, including the spin-wave critical line and the proliferation of vortices at high temperatures. We also verify the T-duality of the bosonic string, showing invariance under the exchange of momentum and winding on S1, the transformation of the sigma model couplings according to the Buscher rules on constant toroidal backgrounds, the enhancement of the current algebra at self-dual radius, and non-geometric T-fold transition functions."
 arxiv: "2604.02313"
 date-updated: 2026-10-07
-journal:
-doi:
+journal: "Journal of High Physics, Volume 2026, article number 232"
+doi: https://doi.org/10.1007/JHEP09(2026)232
 nsf-par:
 code:
-publication-date:
+publication-date: 2026-09-23
 bib-tex: |
   @article{ferko2026topologicaleffectsneuralnetwork,
       title={Topological Effects in Neural Network Field Theory},

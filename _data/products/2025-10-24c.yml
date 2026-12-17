@@ -1,0 +1,27 @@
+type: paper
+iaifi-thrust: T
+arxiv-date: 2025-10-24
+title: "Harnessing Intrinsic Noise for Quantum Simulation of Open Quantum Systems"
+authors: "Sameer Dambal, Akira Sone, Yu Zhang"
+abstract: "Simulating open quantum systems on quantum computers is challenging because dissipative dynamics are nonunitary, whereas gate-based quantum algorithms are typically built from unitary operations. Conventional approaches can overcome this mismatch by embedding nonunitary processes into enlarged unitary circuits, often with ancillary-qubit and gate overhead. In this work, we propose an alternative perspective in which we selectively preserve the physical noise to emulate nonunitary channels. More specifically, we present a partial encoding algorithm that iteratively leverages intrinsic noise to mimic the dynamics of a target open-system. We benchmark the convergence of this algorithm against the dissipative exciton transport Hamiltonian and retrieve their dynamics. By utilizing intrinsic hardware noise to emulate the target nonunitary dynamics, this approach avoids the dual overhead of error-correcting that noise and using ancillary qubits to re-introduce nonunitarity. This significantly reduces both qubit requirements and physical fidelity thresholds, paving the way for more efficient techniques to simulate open quantum systems on quantum computers."
+arxiv: "2510.21075"
+date-updated: 2026-12-16
+journal: "Physical Review A, Vol. 114, Issue 5, Article Number 052418"
+doi: https://doi.org/10.1103/q31d-1b36
+nsf-par:
+code: 
+publication-date: 2026-11-05
+bib-tex: |
+    @article{Dambal_2026,
+       title={Harnessing intrinsic noise for quantum simulation of open quantum systems},
+       volume={114},
+       ISSN={2469-9934},
+       url={http://dx.doi.org/10.1103/q31d-1b36},
+       DOI={10.1103/q31d-1b36},
+       number={5},
+       journal={Physical Review A},
+       publisher={American Physical Society (APS)},
+       author={Dambal, Sameer and Sone, Akira and Zhang, Yu},
+       year={2026},
+       month=Nov},
+    }

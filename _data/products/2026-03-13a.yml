@@ -1,0 +1,26 @@
+type: paper
+iaifi-thrust: E
+arxiv-date: 2026-03-13
+title: "Measurements of the electron neutrino-argon differential cross section without pions in the final state in MicroBooNE"
+authors: "MicroBooNE collaboration"
+abstract: "We present a new measurement of the electron neutrino charged current cross section on argon without pions in the final state. This measurement uses the full MicroBooNE booster neutrino beam dataset of 1.3×1021 protons on target collected at Fermi National Accelerator Laboratory. Events are considered both with and without protons above the kinetic energy visibility threshold. Differential cross sections are extracted in proton and electron kinematics, including energy and angle relative to the neutrino beam direction. The relationship between the hadronic and leptonic systems is explored through the angle between the proton and electron directions. The resulting cross sections are compared to a variety of available generator predictions using different models of neutrino interactions. We find good agreement with most models in lepton kinematics and some discrepancies in the hadronic system modeling, particularly in proton angle."
+arxiv: "2603.13593"
+journal: "Physical Review D, Vol. 114, 032006"
+doi: https://doi.org/10.1103/2zwr-h81t
+nsf-par:
+code: 
+publication-date: 2026-08-12
+bib-tex: |
+  @article{Abratenko_2026,
+   title={Measurements of the electron neutrino-argon differential cross section without pions in the final state in MicroBooNE},
+   volume={114},
+   ISSN={2470-0029},
+   url={http://dx.doi.org/10.1103/2zwr-h81t},
+   DOI={10.1103/2zwr-h81t},
+   number={3},
+   journal={Physical Review D},
+   publisher={American Physical Society (APS)},
+   author={Abratenko, P. and Andrade Aldana, D. and Arellano, L. and Asaadi, J. and Ashkenazi, A. and Balasubramanian, S. and Baller, B. and Barnard, A. and Barr, G. and Barrow, D. and Barrow, J. and Basque, V. and Bateman, J. and Behera, B. and Benevides Rodrigues, O. and Berkman, S. and Bhat, A. and Bhelande, V. and Bhattacharya, M. and Binau, A. and Bishai, M. and Blake, A. and Bogart, B. and Bolton, T. and Brunetti, M. B. and Camilleri, L. and Caratelli, D. and Cavanna, F. and Cerati, G. and Chappell, A. and Chen, Y. and Conrad, J. M. and Convery, M. and Cooper-Troendle, L. and Crespo-Anadón, J. I. and Cross, R. and Del Tutto, M. and Dennis, S. R. and Detje, P. and Diurba, R. and Djurcic, Z. and Duffy, K. and Dytman, S. and Eberly, B. and Englezos, P. and Ereditato, A. and Evans, J. J. and Fang, C. and Foreman, W. and Fleming, B. T. and Franco, D. and Furmanski, A. P. and Gao, F. and Garcia-Gamez, D. and Gardiner, S. and Ge, G. and Gollapinni, S. and Gramellini, E. and Green, P. and Greenlee, H. and Gu, L. and Gu, W. and Guenette, R. and Hagaman, L. and Handley, M. D. and Harrison, M. and Hawkins, S. and Hergenhan, A. and Hen, O. and Hilgenberg, C. and Horton-Smith, G. A. and Hussain, A. and Irwin, B. and Ismail, M. S. and James, C. and Ji, X. and Jo, J. H. and Johnson, A. and Johnson, R. A. and Kalra, D. and Karagiorgi, G. and Kelly, A. and Ketchum, W. and Kirby, M. and Kobilarcik, T. and Kumar, K. and Lane, N. and Li, J.-Y. and Li, Y. and Lin, K. and Littlejohn, B. R. and Liu, L. and Liu, S. and Louis, W. C. and Luo, X. and Mahmud, T. and Majeed, N. and Mariani, C. and Marshall, J. and Martinez Lopez, F. and Martinez Caicedo, D. A. and Manuel Alves, M. G. and Martynenko, S. and Mastbaum, A. and Mawby, I. and McConkey, N. and McConnell, B. and Mellet, L. and Mendez, J. and Micallef, J. and Mogan, A. and Mohayai, T. and Mooney, M. and Moor, A. F. and Moore, C. D. and Mora Lepin, L. and Hernandez Morquecho, M. A. and Moudgalya, M. M. and Mulleriababu, S. and Naples, D. and Navrer-Agasson, A. and Nayak, N. and Nebot-Guinot, M. and Nguyen, C. and Nguyen, L. and Nowak, J. and Oza, N. and Palamara, O. and Pallat, N. and Paolone, V. and Papadopoulou, A. and Papavassiliou, V. and Parkinson, H. B. and Pate, S. F. and Patel, N. and Pavlovic, Z. and Piasetzky, E. and Pletcher, K. and Pophale, I. and Qian, X. and Raaf, J. L. and Radeka, V. and Rafique, A. and Reggiani-Guzzo, M. and Rodriguez Rondon, J. and Rosenberg, M. and Ross-Lonergan, M. and Safa, I. and Sauer, C. and Schmitz, D. W. and Schukraft, A. and Seligman, W. and Shaevitz, M. H. and Sharankova, R. and Shi, J. and Silva, L. and Snider, E. L. and Söldner-Rembold, S. and Spitz, J. and Stancari, M. and John, J. St. and Strauss, T. and Szelc, A. M. and Taniuchi, N. and Terao, K. and Thorpe, C. and Torbunov, D. and Totani, D. and Toups, M. and Trettin, A. and Tsai, Y.-T. and Tyler, J. and Uchida, M. A. and Usher, T. and Viren, B. and Wang, J. and Wang, L. and Weber, M. and Wei, H. and White, A. J. and Wolbers, S. and Wongjirad, T. and Wresilo, K. and Wu, W. and Yandel, E. and Yang, T. and Yates, L. E. and Yu, H. W. and Zeller, G. P. and Zennamo, J. and Zhang, C. and Zhang, Y. and },
+   year={2026},
+   month=Aug },
+  }

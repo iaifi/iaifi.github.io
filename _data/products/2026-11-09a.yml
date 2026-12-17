@@ -1,0 +1,27 @@
+type: paper
+iaifi-thrust: A
+arxiv-date: 2026-11-09
+title: "Imaging exoplanets below the telescope stability limit"
+authors: "Rodrigo Ferrer-Chavez, Jason J. Wang, Katherine L. Bouman, William T. Freeman, Laurent Pueyo, Brandon Y. Feng, Marshall D. Perrin"
+abstract: "Exoplanet imaging is the main method for detailed characterization of planets orbiting beyond 1 au but it requires suppressing the bright glare of the star to see the faint planet light. As well as sophisticated instrumentation, effective image processing is necessary for starlight suppression, which continues to be a substantial limitation. Standard algorithms use reference images for starlight modelling and thus they are limited by inevitable telescope instabilities that change from reference to science observation. Addressing this challenge will increase the number of planets amenable to direct imaging and will be a notable step towards imaging exo-Earths with future observatories. Here we present a new physics-based method for starlight subtraction. Our method combines a multistep optimization with a flexible physical model to produce a starlight model, allowing modelling and compensation of instrument instabilities. We use automatic differentiation (autodiff) to optimize millions of model parameters. We demonstrate our method on observations from the James Webb Space Telescope (JWST) Near-InfraRed Camera (NIRCam) coronagraph instrument. We achieve sensitivity 2-15 times superior to standard techniques, including the first detection of 51 Eridani b at 4.3 μm. This is the first time, to our knowledge, that such an approach has demonstrated substantially improved sensitivity on real, on-sky coronagraphic imaging. Our framework can be extended to other current and future ground-based and space-based observatories, including the Nancy Grace Roman Space Telescope and the Habitable Worlds Observatory (HWO), potentially relaxing the unprecedented stability requirements needed to make these a success."
+arxiv: "2611.13257"
+date-updated: 2026-12-15
+journal: Nature, Vol. 659, Issue 8139
+doi: https://doi.org/10.48550/arXiv.2611.13257
+nsf-par:
+code: https://github.com/rferrerc/pyflip/tree/submission
+publication-date: 2026-11-04
+bib-tex: |
+  @article{Ferrer_Chavez_2026,
+   title={Imaging exoplanets below the telescope stability limit},
+   volume={659},
+   ISSN={1476-4687},
+   url={http://dx.doi.org/10.1038/s41586-026-11213-z},
+   DOI={10.1038/s41586-026-11213-z},
+   number={8139},
+   journal={Nature},
+   publisher={Springer Science and Business Media LLC},
+   author={Ferrer-Chavez, Rodrigo and Wang, Jason J. and Bouman, Katherine L. and Freeman, William T. and Pueyo, Laurent and Feng, Brandon Y. and Perrin, Marshall D.},
+   year={2026},
+   month=Nov, pages={58–62},
+  }

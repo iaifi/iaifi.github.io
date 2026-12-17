@@ -1,10 +1,10 @@
 type: paper
 iaifi-thrust: A
 arxiv-date: 2026-09-04
-title: "A Differentiable Neural Surrogate for Photon Propagation in Neutrino Telescopes"
-authors: "Felix J. Yu, Berthy T. Feng, Nicholas Kamp, Carlos A. Argüelles"
-abstract: "Large-volume neutrino telescopes infer neutrino properties from Cherenkov light, but simulating the transport of billions of photons through highly scattering ice or water is computationally costly. We introduce candela, a differentiable SIREN neural field that learns the photon Green's function of the IceCube Neutrino Observatory, a cubic-kilometer detector embedded in Antarctic glacial ice. Given a point-like energy deposit and sensor, it predicts the expected photon yield and full arrival-time distribution at the sensor. Complete events are simulated by decomposing charged-particle energy deposits into point-like sources and superposing their predicted sensor responses. Trained on Monte-Carlo simulations, candela generates events 50--100× faster than existing methods, with cost scaling only weakly with neutrino energy. It keeps median yields within 2% of the MC expectation and timing distributions at the MC statistical floor across six photon-count decades. The model also provides end-to-end gradients with respect to event parameters and opens a path toward optimizing scattering-medium properties, which often dominate systematic uncertainties in neutrino telescopes."
-arxiv: "2609.04695"
+title: "Baryon-Accelerated Core Collapse in SIDM Halos and its Imprint on Galactic Disks"
+authors: "Zeineb Mezghanni, Elliot Y. Davies, Adriana Dropulic, Gonzalo Herrera, Abdelaziz Hussein, Lina Necib"
+abstract: "The gravitational coupling between dark matter (DM) halos and the baryonic structures they host is one of the most powerful windows into the particle nature of DM. Self-interacting dark matter (SIDM) presents a minimal, well-motivated extension to the dark sector with dramatic consequences for the structure of galaxies and their halos. However, the impact of baryons on SIDM halo evolution and the resulting galactic structure has been underexplored in Milky Way (MW)-size galaxies. In this paper, we demonstrate that the inclusion of a baryonic component in a MW-size galaxy causes accelerated core collapse to begin within the MW's lifetime for a cross section as low as σ/m=1cm2/g. We present a suite of N-body simulations of cold dark matter and SIDM MW-size galaxies with and without a baryonic component for cross sections σ/m=[1.0,2.5,5.0] cm2/g. We find numerically, and semi-analytically, that the presence of a stellar disk and bulge shortens the predicted core collapse timescales from the DM only simulations by a factor of ∼40. Further, as the core collapse begins within the lifetime of the galaxy, the subsequent density increase strengthens the mid-plane restoring force exerted on stellar disk orbits, leading the disk to flare. This work quantifies both directions of the baryon--SIDM coupling: baryons accelerate core collapse in MW-sized halos, and the resulting halo evolution reshapes the disk through thinning and flaring. Both processes open new observational windows into DM."
+arxiv: "2609.05600"
 date-updated: 2026-12-04
 journal:
 doi:
@@ -12,12 +12,12 @@ nsf-par:
 code: 
 publication-date:
 bib-tex: |
-  @misc{yu2026differentiableneuralsurrogatephoton,
-      title={A Differentiable Neural Surrogate for Photon Propagation in Neutrino Telescopes}, 
-      author={Felix J. Yu and Berthy T. Feng and Nicholas Kamp and Carlos A. Argüelles},
+    @misc{mezghanni2026baryonacceleratedcorecollapsesidm,
+      title={Baryon-Accelerated Core Collapse in SIDM Halos and its Imprint on Galactic Disks}, 
+      author={Zeineb Mezghanni and Elliot Y. Davies and Adriana Dropulic and Gonzalo Herrera and Abdelaziz Hussein and Lina Necib},
       year={2026},
-      eprint={2609.04695},
+      eprint={2609.05600},
       archivePrefix={arXiv},
-      primaryClass={astro-ph.HE},
-      url={https://arxiv.org/abs/2609.04695},
+      primaryClass={astro-ph.GA},
+      url={https://arxiv.org/abs/2609.05600}, 
     }
