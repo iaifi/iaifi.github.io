@@ -38,18 +38,18 @@
   priority: high
 
 - type: "industry-lunch"
-  event-name: "Industry Lunch with Christian St. Louis (First Principles)"
+  event-name: "Industry Lunch: Graduate Student Internships"
   event-committee: "the IAIFI Talent Forum"
   event-post-date: "2026-11-22"
   start-date-time: "2026-12-11 12:30"
   end-date-time: "2026-12-11 13:30"
   talk-location: "IAIFI Penthouse (26-648)"
   talk-zoom: https://mit.zoom.us/j/91321571982?pwd=azFxU2U1WHdJS2ZsaFhMRENSb2FRUT09
-  event-details: Details to come
+  event-details: Discuss internship experiences with IAIFI grad students Jose Munoz and Ryan Lopez.
   calendar-link: https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MzlhN21wdTFya3Y5MDQ0anV0a2xoNm90Y2pfMjAyNjEyMDNUMTcwMDAwWiBwNzFva3JscDFlYm9rMWkyN21zaDNmb2R1OEBn&tmsrc=p71okrlp1ebok1i27msh3fodu8%40group.calendar.google.com
   rsvp-link:
   more-info-link:
-  attendance:  in person,  online
+  attendance: 10 in person, 0 online
 
 - type: "social"
   event-name: "Weekly Coffee Hour"
