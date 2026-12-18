@@ -19,6 +19,7 @@ def iaifi_year(year,month):
     if year == '2023': return 'Y4'
     if year == '2024': return 'Y5'
     if year == '2025': return 'Y6'
+    if year == '2026': return 'Y7'
   else:
     if year == '2020': return 'Y0'
     if year == '2021': return 'Y1'
@@ -27,6 +28,7 @@ def iaifi_year(year,month):
     if year == '2024': return 'Y4'
     if year == '2025': return 'Y5'
     if year == '2026': return 'Y6'
+    if year == '2027': return 'Y6'
 
   raise Exception("Year not defined for:" + year + "_" + month)
 
@@ -50,7 +52,7 @@ outputfiledictionary = {}
 outputcountdictionary = {}
 for thrust in ['T','E','A','F']:
   for status in ['submitted','published']:
-    for year in ['Y0','Y1','Y2','Y3','Y4','Y5','Y6']:
+    for year in ['Y0','Y1','Y2','Y3','Y4','Y5','Y6','Y7']:
       for quarter in ['Q1','Q2','Q3','Q4']:
 
         # creating TeX file
@@ -130,7 +132,7 @@ for filename in products:
 # Closing all of the output files
 for thrust in ['T','E','A','F']:
   for status in ['submitted','published']:
-    for year in ['Y0','Y1','Y2','Y3','Y4','Y5','Y6']:
+    for year in ['Y0','Y1','Y2','Y3','Y4','Y5','Y6','Y7']:
       for quarter in ['Q1','Q2','Q3','Q4']:
 
         datename = year + "_" + quarter
