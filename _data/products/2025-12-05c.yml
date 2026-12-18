@@ -23,5 +23,5 @@ bib-tex: |
    publisher={IOP Publishing},
    author={Tsoi, Ho Fung and Rankin, Dylan and Loncar, Vladimir and Harris, Philip},
    year={2026},
-   month=Sept, pages={055025},
+   month= sep, pages={055025},
   }
