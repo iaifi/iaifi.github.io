@@ -1,6 +1,10 @@
 ---
-
-## layout: article header: false footer: false title: "IAIFI Fall 2026 Wrap-Up" show\_title: false
+layout: article 
+header: false 
+footer: false 
+title: "IAIFI Fall 2026 Wrap-Up" 
+show\_title: false
+---
 
 <div align="center"  markdown="1">
    [Display this email in your browser](https://iaifi.org/iaifi-reminders/iaifi-news_semester-wrapup){:.button.button--xs}
@@ -193,34 +197,76 @@ Read the latest [IAIFI papers](https://iaifi.org/papers.html) on arXiv\! Here, t
 
 ### Foundational AI
 
-{% assign start\_date \= '2026-06-01' \| date: '%s' %} {% assign end\_date \= '2026-12-31' \| date: '%s' %} {% assign products \= site.data.products \| sort \| reverse %} {% for product in products %} {% assign paper \= product %} {% if paper.type \== "paper" %} {% if paper.iaifi-thrust \== "F" %} {% assign paper\_date \= paper.arxiv-date \| date: '%s' %} {% if paper\_date \>= start\_date and paper\_date \<= end\_date %} {% assign arxiv\_url \= "[https\://arxiv.org/abs/](https://arxiv.org/abs/)" \| append: paper.arxiv %}
+{% assign start\_date \= '2026-06-01' \| date: '%s' %} 
+{% assign end\_date \= '2026-12-31' \| date: '%s' %} 
+{% assign products \= site.data.products \| sort \| reverse %} 
+{% for product in products %} 
+{% assign paper \= product %} 
+{% if paper.type \== "paper" %} 
+{% if paper.iaifi-thrust \== "F" %} 
+{% assign paper\_date \= paper.arxiv-date \| date: '%s' %} 
+{% if paper\_date \>= start\_date and paper\_date \<= end\_date %} 
+{% assign arxiv\_url \= "[https\://arxiv.org/abs/](https://arxiv.org/abs/)" \| append: paper.arxiv %}
+- \[{{paper.title}}\]({%if paper.doi \!= blank %}{{paper.doi}}){%else %}{{arxiv\_url}})
+<br>
+{% endif %}
+{% endif %}
+{% endif %}
+{% endif %}
+{% endfor %}
 
-- \[{{paper.title}}\]({%if paper.doi \!= blank %}{{paper.doi}}){%else %}{{arxiv\_url}})<br> {% endif %} {% endif %} {% endif %} {% endif %} {% endfor %}
-
-[View all Foundational AI papers](https://iaifi.org/papers-ai.html){:.button.button--outline-primary.button--pill.button--sm}
+[View all Foundational AI papers](https://iaifi.org/papers-ai.html)
+{:.button.button--outline-primary.button--pill.button--sm}
 
 ### Theoretical Physics
-
-{% for product in products %} {% assign paper \= product %} {% if paper.type \== "paper" %} {% if paper.iaifi-thrust \== "T" %} {% assign paper\_date \= paper.arxiv-date \| date: '%s' %} {% if paper\_date \>= start\_date and paper\_date \<= end\_date %} {% assign arxiv\_url \= "[https\://arxiv.org/abs/](https://arxiv.org/abs/)" \| append: paper.arxiv %}
-
-- \[{{paper.title}}\]({%if paper.doi \!= blank %}{{paper.doi}}){%else %}{{arxiv\_url}})<br> {% endif %} {% endif %} {% endif %} {% endif %} {% endfor %}
+{% for product in products %}
+{% assign paper = product %}
+{% if paper.type == "paper" %}
+{% if paper.iaifi-thrust == "T" %}
+{% assign paper_date = paper.arxiv-date | date: '%s' %}
+{% if paper_date >= start_date and paper_date <= end_date %}
+{% assign arxiv_url = "https://arxiv.org/abs/" | append: paper.arxiv %}
+- [{{paper.title}}]({%if paper.doi != blank %}{{paper.doi}}){%else %}{{arxiv_url}})<br>
+{% endif %}
+{% endif %}
+{% endif %}
+{% endif %}
+{% endfor %}
 
 [View all Theoretical Physics papers](https://iaifi.org/papers-theory.html){:.button.button--outline-primary.button--pill.button--sm}
 
 ### Experimental Physics
-
-{% for product in products %} {% assign paper \= product %} {% if paper.type \== "paper" %} {% if paper.iaifi-thrust \== "E" %} {% assign paper\_date \= paper.arxiv-date \| date: '%s' %} {% if paper\_date \>= start\_date and paper\_date \<= end\_date %} {% assign arxiv\_url \= "[https\://arxiv.org/abs/](https://arxiv.org/abs/)" \| append: paper.arxiv %}
-
-- \[{{paper.title}}\]({%if paper.doi \!= blank %}{{paper.doi}}){%else %}{{arxiv\_url}})<br> {% endif %} {% endif %} {% endif %} {% endif %} {% endfor %}
+{% for product in products %}
+{% assign paper = product %}
+{% if paper.type == "paper" %}
+{% if paper.iaifi-thrust == "E" %}
+{% assign paper_date = paper.arxiv-date | date: '%s' %}
+{% if paper_date >= start_date and paper_date <= end_date %}
+{% assign arxiv_url = "https://arxiv.org/abs/" | append: paper.arxiv %}
+- [{{paper.title}}]({%if paper.doi != blank %}{{paper.doi}}){%else %}{{arxiv_url}})<br>
+{% endif %}
+{% endif %}
+{% endif %}
+{% endif %}
+{% endfor %}
 
 [View all Experimental Physics papers](https://iaifi.org/papers-experiment.html){:.button.button--outline-primary.button--pill.button--sm}
 
 ### Astrophysics
-
-{% for product in products %} {% assign paper \= product %} {% if paper.type \== "paper" %} {% if paper.iaifi-thrust \== "A" %} {% assign paper\_date \= paper.arxiv-date \| date: '%s' %} {% if paper\_date \>= start\_date and paper\_date \<= end\_date %} {% assign arxiv\_url \= "[https\://arxiv.org/abs/](https://arxiv.org/abs/)" \| append: paper.arxiv %}
-
-- \[{{paper.title}}\]({%if paper.doi \!= blank %}{{paper.doi}}){%else %}{{arxiv\_url}})<br> {% endif %} {% endif %} {% endif %} {% endif %} {% endfor %}
+{% for product in products %}
+{% assign paper = product %}
+{% if paper.type == "paper" %}
+{% if paper.iaifi-thrust == "A" %}
+{% assign paper_date = paper.arxiv-date | date: '%s' %}
+{% if paper_date >= start_date and paper_date <= end_date %}
+{% assign arxiv_url = "https://arxiv.org/abs/" | append: paper.arxiv %}
+- [{{paper.title}}]({%if paper.doi != blank %}{{paper.doi}}){%else %}{{arxiv_url}})<br>
+{% endif %}
+{% endif %}
+{% endif %}
+{% endif %}
+{% endfor %}
 
 [View all Astrophysics papers](https://iaifi.org/papers-astro.html){:.button.button--outline-primary.button--pill.button--sm}
 
-{% include\_relative iaifi-reminder\_footer.html %}
+{% include_relative iaifi-reminder_footer.html %}
