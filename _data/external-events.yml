@@ -1,4 +1,28 @@
 - type: "external-event"
+  event-name: "CLARIPHY AI Collaboration Meeting"
+  event-organizer: "CLARIPHY"
+  more-info-link: "https://app.slack.com/t/clariphyworkspace/join/SNHHbHqQRQH"
+  event-post-date: "2026-12-21"
+  start-date-time: "2027-02-15 09:00"
+  end-date-time: "2027-02-017 06:00"
+  talk-location: "Georgia Tech in Atlanta"
+  talk-zoom: 
+  event-details: "Participation is welcome from across experimental particle and nuclear physics, at universities and DOE laboratories alike, whether you already lead an AI project or are just getting started. More details wrt lodging and the structure of the meeting will follow soon."  
+  calendar-link: ""
+
+- type: "external-event"
+  event-name: "Recent advances in the mathematics and physics of Yang-Mills theory Workshop"
+  event-organizer: "Harvard University"
+  more-info-link: "https://cmsa.fas.harvard.edu/event/yangmills/"
+  event-post-date: "2026-12-21"
+  start-date-time: "2027-02-03 09:00"
+  end-date-time: "2027-02-05 06:00"
+  talk-location: "CMSA, 20 Garden Street, Cambridge MA"
+  talk-zoom: 
+  event-details: "Our workshop will bring together experts at various career stages and several of the research groups directing the recent advances on Yang-Mills. The main objective is to exchange and better understand the results, to identify important directions, coordinate future work, and to contribute to the broader rethinking which has been stimulated by AI."  
+  calendar-link: "https://cmsa.fas.harvard.edu/event/yangmills/#:~:text=Add%20to-,calendar,-Google%20Calendar"
+
+- type: "external-event"
   event-name: "Statistics in the Era of AI"
   event-organizer: "PHYSTAT & Terascale School"
   more-info-link: "https://indico.cern.ch/event/1711200/"
