@@ -3,7 +3,7 @@ layout: article
 header: false 
 footer: false 
 title: "IAIFI Fall 2026 Wrap-Up" 
-show\_title: false
+show_title: false
 ---
 
 <div align="center"  markdown="1">
@@ -197,17 +197,17 @@ Read the latest [IAIFI papers](https://iaifi.org/papers.html) on arXiv\! Here, t
 
 ### Foundational AI
 
-{% assign start\_date \= '2026-06-01' \| date: '%s' %} 
-{% assign end\_date \= '2026-12-31' \| date: '%s' %} 
-{% assign products \= site.data.products \| sort \| reverse %} 
-{% for product in products %} 
-{% assign paper \= product %} 
-{% if paper.type \== "paper" %} 
-{% if paper.iaifi-thrust \== "F" %} 
-{% assign paper\_date \= paper.arxiv-date \| date: '%s' %} 
-{% if paper\_date \>= start\_date and paper\_date \<= end\_date %} 
-{% assign arxiv\_url \= "[https\://arxiv.org/abs/](https://arxiv.org/abs/)" \| append: paper.arxiv %}
-- \[{{paper.title}}\]({%if paper.doi \!= blank %}{{paper.doi}}){%else %}{{arxiv\_url}})
+{% assign start_date = '2026-06-01' | date: '%s' %}
+{% assign end_date = '2026-12-31' | date: '%s' %}
+{% assign products = site.data.products | sort | reverse %}
+{% for product in products %}
+{% assign paper = product %}
+{% if paper.type == "paper" %}
+{% if paper.iaifi-thrust == "F" %}
+{% assign paper_date = paper.arxiv-date | date: '%s' %}
+{% if paper_date >= start_date and paper_date <= end_date %}
+{% assign arxiv_url = "https://arxiv.org/abs/" | append: paper.arxiv %}
+- [{{paper.title}}]({%if paper.doi != blank %}{{paper.doi}}){%else %}{{arxiv_url}})
 <br>
 {% endif %}
 {% endif %}
