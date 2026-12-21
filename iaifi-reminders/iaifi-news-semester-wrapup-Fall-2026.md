@@ -64,7 +64,7 @@ Undergraduate students (sophomore, junior, or non-graduating seniors) who might 
 
 ## IAIFI Colloquium Series
 
-<img src="https://iaifi.org/images/2025-fall-colloquium.jpeg" align="center" style="float: right; max-width:3024px;width:35%" hspace="10" vspace="0"> 
+<img src="https://iaifi.org/images/2026_colloquium_Jake-Nibauer.jpg" align="center" style="float: right; max-width:3024px;width:35%" hspace="10" vspace="0"> 
 
 &nbsp;
 
