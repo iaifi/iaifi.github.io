@@ -54,7 +54,7 @@ Apply for our [2027 IAIFI Summer School](https://iaifi.org/phd-summer-school.htm
 
 ### MIT Summer Research Program (MSRP)
 
-<img src="https://iaifi.org/images/small-photo-2025-msrp-lunch..jpg" align="center" style="float: right; max-width:5990px;width:35%" hspace="10" vspace="0"> 
+<img src="https://iaifi.org/images/photo-2026-msrp-posters.jpeg" align="center" style="float: right; max-width:5990px;width:35%" hspace="10" vspace="0"> 
 
 &nbsp;
 
