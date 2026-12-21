@@ -185,7 +185,7 @@ Junior Researchers include undergraduate students, graduate students, postdocs, 
 
 &nbsp;
 
-*IAIFI members participate in a variety of events throughout the semester, including colloquia, journal clubs, and networking events.*
+*IAIFI members participate in a variety of events throughout the semester, including colloquia, lunch discussions, and networking events.*
 
 ## IAIFI Research on arXiv
 
