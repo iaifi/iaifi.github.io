@@ -47,7 +47,7 @@ Apply for our [2027 IAIFI Summer School](https://iaifi.org/phd-summer-school.htm
 - What: View the agenda [on the Summer School webpage](https://iaifi.org/phd-summer-school.html#lecturers). Lecturer details will be added as they are confirmed by the organizing committee.  
 - See [FAQs](https://iaifi.org/phd-summer-school.html#faq) on the Summer School webpage
 
-<img src="https://iaifi.org/images/summer-workshop-logo_2026.png" align="left" style="float: left;max-width:5990px;width:30%" hspace="10" vspace="10"> 
+<img src="https://iaifi.org/images/summer-workshop-logo_2027.png" align="left" style="float: left;max-width:5990px;width:30%" hspace="10" vspace="10"> 
 **Also save the date for the [IAIFI Summer Workshop 2027](https://iaifi.org/summer-workshop), which will be held August 9–13, 2027 in Boston/Cambridge (exact location TBA)! Registration will open in January 2027.**
 
 &nbsp;
@@ -130,10 +130,6 @@ In August 2026, we held our fifth annual Summer School and Workshop at Universit
 
 <div class="image-row">
   <img src="https://iaifi.org/images/2026-summer-school-group-photo.jpeg" alt="Group photo">
-
-&nbsp;
-
-<div class="image-row">
   <img src="https://iaifi.org/images/small-photo-2026-workshop-dinner.jpg" alt="Dinner">
   <img src="https://iaifi.org/images/Workshop-2026_Day1.jpg" alt="Workshop">
 </div>

@@ -3,8 +3,8 @@
   event-organizer: "CLARIPHY"
   more-info-link: "https://app.slack.com/t/clariphyworkspace/join/SNHHbHqQRQH"
   event-post-date: "2026-12-20"
-  start-date-time: "2027-02-15 09:00"
-  end-date-time: "2027-02-017 06:00"
+  start-date-time: "2027-02-15"
+  end-date-time: "2027-02-17"
   talk-location: "Georgia Tech in Atlanta"
   talk-zoom: 
   event-details: "Participation is welcome from across experimental particle and nuclear physics, at universities and DOE laboratories alike, whether you already lead an AI project or are just getting started. More details wrt lodging and the structure of the meeting will follow soon."  
@@ -15,8 +15,8 @@
   event-organizer: "Harvard University"
   more-info-link: "https://cmsa.fas.harvard.edu/event/yangmills/"
   event-post-date: "2026-12-20"
-  start-date-time: "2027-02-03 09:00"
-  end-date-time: "2027-02-05 06:00"
+  start-date-time: "2027-02-03"
+  end-date-time: "2027-02-05"
   talk-location: "CMSA, 20 Garden Street, Cambridge MA"
   talk-zoom: 
   event-details: "Our workshop will bring together experts at various career stages and several of the research groups directing the recent advances on Yang-Mills. The main objective is to exchange and better understand the results, to identify important directions, coordinate future work, and to contribute to the broader rethinking which has been stimulated by AI."  
