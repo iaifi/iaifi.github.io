@@ -7,28 +7,29 @@ show_title: false
 ---
 
 <style>
-  /* Every section heading starts below any floated image above it */
   .article__content h2, .article__content h3 { clear: both; }
-
-  /* Banner */
   .wrapup-banner { display: block; width: 100%; height: auto; margin: 1rem 0; }
 
-  /* Image beside text: one width, right-aligned, top level with the text */
+  /* Image beside text */
   .wrapup-side { float: right; width: 35%; height: auto; margin: 0.35rem 0 1rem 1.5rem; }
   .wrapup-small { width: 25%; }
+  .wrapup-photo { object-fit: cover; border-radius: 6px; }
 
-  /* Photos (not logos) are all shown at 4:3, whatever their original shape */
-  .wrapup-photo { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+  /* Fixed heights, used by email */
+  .wrapup-tall { height: 150px; }
+  .wrapup-row { clear: both; display: flex; margin: 1.5rem 0; }
+  .wrapup-row img { flex: 1 1 0; min-width: 0; width: 47%; height: 205px; }
 
-  /* Two photos side by side, filling the text width */
-  .wrapup-row { clear: both; display: flex; gap: 1rem; margin: 1.5rem 0; }
-  .wrapup-row img { flex: 1 1 0; min-width: 0; width: 50%; height: auto; }
+  /* Website: heights adjust to the page width */
+  @supports (aspect-ratio: 4 / 3) {
+    .wrapup-photo, .wrapup-row img { height: auto; aspect-ratio: 4 / 3; }
+  }
 
   /* Phones: stack everything at full width */
   @media (max-width: 600px) {
     .wrapup-side { float: none; display: block; width: 100%; margin: 0.5rem 0 1rem; }
-    .wrapup-row { flex-direction: column; }
-    .wrapup-row img { width: 100%; }
+    .wrapup-row { display: block; }
+    .wrapup-row img { display: block; width: 100%; margin: 0 0 1rem 0 !important; }
   }
 </style>
 
@@ -78,7 +79,7 @@ Undergraduate students (sophomore, junior, or non-graduating seniors) who might 
 
 ## IAIFI Colloquium Series
 
-<img src="https://iaifi.org/images/2026_colloquium_Jake-Nibauer.JPG" alt="Jake Nibauer giving an IAIFI Colloquium" class="wrapup-side wrapup-photo" align="right" width="320" style="object-position: 50% 90%;">
+<img src="https://iaifi.org/images/2026_colloquium_Jake-Nibauer.JPG" alt="Jake Nibauer giving an IAIFI Colloquium" class="wrapup-side wrapup-photo wrapup-tall" align="right" width="320" style="object-position: 50% 90%;">
 Thank you to our speakers for this term: [Adrian Bayer](https://adrianbayer.github.io/), [Gurtej Kanwar](https://www.ph.ed.ac.uk/people/gurtej-kanwar), [Nicole Hartman](https://nhartman94.github.io/), [Mike Williams](https://physics.mit.edu/faculty/michael-williams/), [David Pfau](http://davidpfau.com/), [Deep Deka](https://deepjyotideka.github.io/) and [Jake Nibauer](http://jnibauer.github.io/)\!
 
 The IAIFI Colloquium series will continue in Spring 2027\!
@@ -111,8 +112,8 @@ In August 2026, we held our fifth annual Summer School at the University of Mass
 [Watch the 2026 Workshop Talks on YouTube](https://youtube.com/playlist?list=PLTWir0mD34MA&si=HcXzoY-0QePD8VbR){:.button.button--outline-primary.button--pill.button--sm}  [Apply for the 2027 Summer School](https://iaifi.org/phd-summer-school.html#apply){:.button.button--outline-primary.button--pill.button--sm}
 
 <div class="wrapup-row">
-  <img src="https://iaifi.org/images/2026-summer-school-group-photo.jpeg" alt="2026 IAIFI Summer School group photo" class="wrapup-photo" width="48%">
-  <img src="https://iaifi.org/images/2026-summer-workshop-postersession.jpg" alt="Poster session at the 2026 IAIFI Summer Workshop" class="wrapup-photo" width="48%" style="object-position: 50% 75%;">
+  <img src="https://iaifi.org/images/2026-summer-school-group-photo.jpeg" alt="2026 IAIFI Summer School group photo" class="wrapup-photo" width="47%">
+  <img src="https://iaifi.org/images/2026-summer-workshop-postersession.jpg" alt="Poster session at the 2026 IAIFI Summer Workshop" class="wrapup-photo" width="47%" style="margin-left: 16px; object-position: 50% 75%;">
 </div>
 
 ### IAIFI News
@@ -140,8 +141,8 @@ Junior Researchers include undergraduate students, graduate students, postdocs, 
 [Details for Junior Researchers](https://iaifi.org/junior-interest.html){:.button.button--outline-primary.button--pill.button--sm}
 
 <div class="wrapup-row">
-  <img src="https://iaifi.org/images/2026-Fall-members.jpeg" alt="IAIFI members talking in a lounge" class="wrapup-photo" width="48%">
-  <img src="https://iaifi.org/images/2026-fall-social.JPG" alt="IAIFI members at the Fall 2026 social" class="wrapup-photo" width="48%">
+  <img src="https://iaifi.org/images/2026-Fall-members.jpeg" alt="IAIFI members talking in a lounge" class="wrapup-photo" width="47%">
+  <img src="https://iaifi.org/images/2026-fall-social.JPG" alt="IAIFI members at the Fall 2026 social" class="wrapup-photo" width="47%" style="margin-left: 16px;">
 </div>
 
 *IAIFI members participate in a variety of events throughout the semester, including colloquia, lunch discussions, and networking events.*
