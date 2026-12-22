@@ -15,6 +15,7 @@ show_title: false
 
   /* Image beside text: one width, right-aligned, top level with the text */
   .wrapup-side { float: right; width: 35%; height: auto; margin: 0.35rem 0 1rem 1.5rem; }
+  .wrapup-small { width: 25%; }
 
   /* Photos (not logos) are all shown at 4:3, whatever their original shape */
   .wrapup-photo { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
@@ -53,7 +54,7 @@ Apply for our [2027 IAIFI Summer School](https://iaifi.org/phd-summer-school.htm
 
 **Application details:**
 
-- The [application deadline](https://app.smartsheet.com/b/form/01a2424bc24c71c5b55ab1d79fc6fe3c) is **February 8, 2027**. Applicants will be notified of their status by February 19, 2027\.  
+- The [application deadline](https://app.smartsheet.com/b/form/01a2424bc24c71c5b55ab1d79fc6fe3c) is **February 8, 2027**. Applicants will be notified of their status by February 15, 2027\.  
 - There is no registration fee for the Summer School. Costs of dorm accommodations will be reimbursed by IAIFI, contingent upon attendance. Students for the Summer School are expected to cover the cost of travel.  
 - Lunch each day, as well as coffee and snacks at breaks, will be provided during the Summer School, along with at least one dinner during the Summer School.  
 - Virtual attendance can be accommodated.
@@ -96,9 +97,9 @@ IAIFI regularly posts research highlights on our website, showcasing the innovat
 
 ### Cambridge Science Carnival 2026
 
+<img src="https://iaifi.org/images/small-photo-2026-cambridgesciencecarnival.jpg" alt="Visitors at the IAIFI booth at the Cambridge Science Carnival" class="wrapup-side wrapup-small wrapup-photo" align="right" width="215">
 **October 4, 2026**
 
-<img src="https://iaifi.org/images/small-photo-2026-cambridgesciencecarnival.jpg" alt="Visitors at the IAIFI booth at the Cambridge Science Carnival" class="wrapup-side wrapup-photo" align="right" width="320">
 We hosted a booth at the [Cambridge Science Carnival](https://cambridgesciencecarnival.org) for the fifth year in a row\! This included several AI+Physics activities for all ages, and IAIFI members were able to chat with more than 500 community members over the course of the afternoon.
 
 ### Summer School and Workshop
