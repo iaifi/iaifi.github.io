@@ -113,7 +113,7 @@ In August 2026, we held our fifth annual Summer School at the University of Mass
 
 <div class="wrapup-row">
   <img src="https://iaifi.org/images/2026-summer-school-group-photo.jpeg" alt="2026 IAIFI Summer School group photo" class="wrapup-photo" width="47%">
-  <img src="https://iaifi.org/images/2026-summer-workshop-postersession.jpg" alt="Poster session at the 2026 IAIFI Summer Workshop" class="wrapup-photo" width="47%" style="margin-left: 16px; object-position: 50% 75%;">
+  <img src="https://iaifi.org/images/2026-summer-workshop-postersession.jpg" alt="Poster session at the 2026 IAIFI Summer Workshop" class="wrapup-photo" width="47%" style="margin-left: 16px; object-position: 50% 50%;">
 </div>
 
 ### IAIFI News
