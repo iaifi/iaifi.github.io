@@ -130,8 +130,7 @@ In August 2026, we held our fifth annual Summer School and Workshop at Universit
 
 <div class="image-row">
   <img src="https://iaifi.org/images/2026-summer-school-group-photo.jpeg" alt="Group photo">
-  <img src="https://iaifi.org/images/small-photo-2026-workshop-dinner.jpg" alt="Dinner">
-  <img src="https://iaifi.org/images/Workshop-2026_Day1.jpg" alt="Workshop">
+  <img src="https://iaifi.org/images/2026-summer-workshop-postersession.jpg" alt="Workshop">
 </div>
 
 &nbsp;
