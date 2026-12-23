@@ -1,4 +1,124 @@
 - type: "colloquium"
+  semester: "spring-2026"
+  speaker-name: "Logan Wright"
+  speaker-title: "Assistant Professor"
+  speaker-affiliation: "Yale University"
+  speaker-website: "https://engineering.yale.edu/research-and-faculty/faculty-directory/logan-wright"
+  speaker-photo-location: "images/small-photo-logan-wright.jpg"
+  start-date-time: "2027-02-12 14:00"
+  end-date-time: "2027-02-12 15:00"
+  talk-location: "MIT Kolker Room (26-414)"
+  talk-title: "Details to come"
+  talk-abstract: 
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NmV0bWJ2cWlnb3Nrb3A1ZTdrajByZTFxdnAgYzZwNzIwMGRwbjE0c201M2owMWExZXZwODhAZw&tmsrc=c6p7200dpn14sm53j01a1evp88%40group.calendar.google.com"
+  slides-link:
+  youtube-link:
+  speaker-thrust: "experimental physics"
+  speaker-gender: "man"
+  priority: high
+  talk-attendance:  in person,  virtual
+  
+- type: "colloquium"
+  semester: "spring-2026"
+  speaker-name: "Miranda Cheng"
+  speaker-title: "Professor"
+  speaker-affiliation: "University of Cambridge"
+  speaker-website: "https://sites.google.com/site/mcheng0606/?pli=1&authuser=0"
+  speaker-photo-location: "images/small-photo-miranda-cheng.jpg"
+  start-date-time: "2027-02-26 14:00"
+  end-date-time: "2027-02-26 15:00"
+  talk-location: "MIT Kolker Room (26-414)"
+  talk-title: "Details to come"
+  talk-abstract:
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MzV1YWkyZHV2N25zbWM1ZDFxajdubDhwZzIgYzZwNzIwMGRwbjE0c201M2owMWExZXZwODhAZw&tmsrc=c6p7200dpn14sm53j01a1evp88%40group.calendar.google.com"
+  slides-link:
+  youtube-link:
+  speaker-thrust: "theoretical physics"
+  speaker-gender: "woman"
+  priority: high
+  talk-attendance:  in person,  virtual
+  
+- type: "colloquium"
+  semester: "spring-2026"
+  speaker-name: "Andrey Gromov"
+  speaker-title: "Staff AI Research Scientist"
+  speaker-affiliation: "Meta Superintelligence Labs"
+  speaker-website: "https://www.gromov.ai"
+  speaker-photo-location: "images/small-photo-andrey-gromov.jpg"
+  start-date-time: "2027-03-12 14:00"
+  end-date-time: "2027-03-12 15:00"
+  talk-location: "MIT Kolker Room (26-414)"
+  talk-title: "Details to come"
+  talk-abstract:
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NGJ1MzJpM2dwYzkxbHBjcW1nY2M4ZWdvYmUgYzZwNzIwMGRwbjE0c201M2owMWExZXZwODhAZw&tmsrc=c6p7200dpn14sm53j01a1evp88%40group.calendar.google.com"
+  slides-link:
+  youtube-link:
+  speaker-thrust: "AI"
+  speaker-gender: "man"
+  priority: high
+  talk-attendance:  in person,  virtual
+  
+- type: "colloquium"
+  semester: "spring-2026"
+  speaker-name: "Roberto Trotta"
+  speaker-title: "Professor"
+  speaker-affiliation: "International School for Advanced Studies (SISSA)"
+  speaker-website: "https://robertotrotta.com"
+  speaker-photo-location: "images/small-photo-roberto-trotta.jpg"
+  start-date-time: "2027-04-09 14:00"
+  end-date-time: "2027-04-09 15:00"
+  talk-location: "MIT Kolker Room (26-414)"
+  talk-title: "Details to come"
+  talk-abstract:
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MXNpbjV2Yjd0Y2Q0aG82a3A0M3M4anNoOWMgYzZwNzIwMGRwbjE0c201M2owMWExZXZwODhAZw&tmsrc=c6p7200dpn14sm53j01a1evp88%40group.calendar.google.com"
+  slides-link:
+  youtube-link:
+  speaker-thrust: "astrophysics"
+  speaker-gender: "man"
+  priority: high
+  talk-attendance:  in person,  virtual
+  
+- type: "colloquium"
+  semester: "spring-2026"
+  speaker-name: "Speaker TBA"
+  speaker-title: ""
+  speaker-affiliation: ""
+  speaker-website: ""
+  speaker-photo-location: ""
+  start-date-time: "2027-04-23 14:00"
+  end-date-time: "2027-04-23 15:00"
+  talk-location: "MIT Kolker Room (26-414)"
+  talk-title: "Details to come"
+  talk-abstract:
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=M2dzNzA0MjhudDJvNTRvZTFrNnZybTlmYWMgYzZwNzIwMGRwbjE0c201M2owMWExZXZwODhAZw&tmsrc=c6p7200dpn14sm53j01a1evp88%40group.calendar.google.com"
+  slides-link:
+  youtube-link:
+  speaker-thrust: ""
+  speaker-gender: ""
+  priority: high
+  talk-attendance:  in person,  virtual
+  
+- type: "colloquium"
+  semester: "spring-2026"
+  speaker-name: "Lina Necib"
+  speaker-title: "Associate Professor"
+  speaker-affiliation: "MIT/IAIFI"
+  speaker-website: "https://lnecib.com"
+  speaker-photo-location: "images/small-photo-lina-necib.jpg"
+  start-date-time: "2027-05-07 14:00"
+  end-date-time: "2027-05-07 15:00"
+  talk-location: "MIT Kolker Room (26-414)"
+  talk-title: "Details to come"
+  talk-abstract:
+  calendar-link: "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MzZ1bmU4Nmt1aTdhbHBzc3ZqYmNkY25hN3IgYzZwNzIwMGRwbjE0c201M2owMWExZXZwODhAZw&tmsrc=c6p7200dpn14sm53j01a1evp88%40group.calendar.google.com"
+  slides-link:
+  youtube-link:
+  speaker-thrust: "astrophysics"
+  speaker-gender: "woman"
+  priority: high
+  talk-attendance:  in person,  virtual
+
+- type: "colloquium"
   semester: "fall-2026"
   speaker-name: "Adrian Bayer"
   speaker-title: "Postdoctoral Fellow"
